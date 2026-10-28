@@ -293,6 +293,9 @@ def parse_args(argv=None) -> argparse.Namespace:
 
 
 def run(args: argparse.Namespace) -> None:
+    # imported here so matplotlib is only loaded when figures are needed
+    import visualizations
+
     raw = load_raw(args.input)
     validated = validate_schema(raw)
     cleaned = clean(validated)
@@ -300,6 +303,11 @@ def run(args: argparse.Namespace) -> None:
 
     features = feature_engineering.build_features(cleaned)
     save_csv(features, FEATURES_FILE)
+
+    if args.skip_figures:
+        logger.info("Figure generation skipped (--skip-figures)")
+    else:
+        visualizations.make_all_figures(features, FIGURES_DIR)
 
 
 def main(argv=None) -> int:
