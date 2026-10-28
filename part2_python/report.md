@@ -26,7 +26,7 @@ Every step writes its own log line, and changes are logged at WARNING with the r
 
 ## 2. Findings from the visualisations
 
-1. **Hourly profile, weekday vs weekend (`01`).** Weekdays have two commuter peaks: 07:00 averages about 6,180 vehicles and 16:00 about 6,330, both above the 5,500 threshold. Weekends rise to a flat midday plateau of about 4,400 and never reach congestion on average. The two curves converge after 19:00.
+1. **Hourly profile, weekday vs weekend (`01`).** Weekdays have two commuter peaks: 07:00 averages about 6,060 vehicles and 16:00 about 6,240, both above the 5,500 threshold. Weekends rise to a flat midday plateau of about 4,400 and never reach congestion on average. The two curves converge after 19:00.
 2. **Congestion heatmap, hour × day (`02`).** Congestion is almost entirely a weekday 06:00–08:00 and 15:00–17:00 phenomenon. Tuesday to Thursday at 16:00 are congested in 94–96% of hours. Friday's evening peak starts earlier (14:00) and fades faster (17:00 at 63%). Weekends are under 5% at every hour.
 3. **Weekday-peak volume by weather (`03`).** Holding the time of day fixed, most weather types give peak volumes between 5,750 and 6,050. **Snow is the clear exception, at 5,206, about 10% lower.** This confirms the Part 1 result that the apparent clear-vs-cloudy effect is mostly a time-of-day effect.
 4. **Temperature vs traffic (`04`).** The relationship is weak (r = 0.14). Every temperature band spans 0–7,000 vehicles because the hour of the day dominates. The mean rises at 25 °C and above, which reflects summer daytime hours, and falls sharply below −25 °C, where there are few observations.
