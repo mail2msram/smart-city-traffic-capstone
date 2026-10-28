@@ -1,0 +1,15 @@
+2026-10-28 13:47:04 | INFO     | traffic_cli | Command invoked: lookup with arguments {'command': 'lookup', 'datetime': '2017-05-01 08:00'}
+2026-10-28 13:47:04 | INFO     | traffic_cli | Loaded processed data traffic_features.csv: 40575 rows x 47 columns
+2026-10-28 13:47:04 | INFO     | traffic_cli | Command lookup completed
+2026-10-28 13:47:04 | INFO     | traffic_cli | Command invoked: peaks with arguments {'command': 'peaks', 'day_type': 'weekday', 'top': 3}
+2026-10-28 13:47:04 | INFO     | traffic_cli | Loaded processed data traffic_features.csv: 40575 rows x 47 columns
+2026-10-28 13:47:04 | INFO     | traffic_cli | Command peaks completed
+2026-10-28 13:47:05 | INFO     | traffic_cli | Command invoked: compare with arguments {'command': 'compare'}
+2026-10-28 13:47:05 | INFO     | traffic_cli | Loaded processed data traffic_features.csv: 40575 rows x 47 columns
+2026-10-28 13:47:05 | INFO     | traffic_cli | Command compare completed
+2026-10-28 13:47:05 | INFO     | traffic_cli | Command invoked: recommend with arguments {'command': 'recommend', 'day_type': 'weekday', 'weather': 'snow', 'from_hour': 6, 'to_hour': 20}
+2026-10-28 13:47:05 | INFO     | traffic_cli | Loaded processed data traffic_features.csv: 40575 rows x 47 columns
+2026-10-28 13:47:05 | INFO     | traffic_cli | Command recommend completed
+2026-10-28 13:47:05 | INFO     | traffic_cli | Command invoked: lookup with arguments {'command': 'lookup', 'datetime': '2017-13-45'}
+2026-10-28 13:47:06 | INFO     | traffic_cli | Loaded processed data traffic_features.csv: 40575 rows x 47 columns
+2026-10-28 13:47:06 | ERROR    | traffic_cli | Invalid input for 'lookup': '2017-13-45' is not a valid date/time. Use YYYY-MM-DD HH:MM, e.g. 2017-05-01 08:00
