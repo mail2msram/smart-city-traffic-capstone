@@ -17,6 +17,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+import feature_engineering
+from feature_engineering import WEATHER_SEVERITY
+
 logger = logging.getLogger(__name__)
 
 HERE = Path(__file__).resolve().parent
@@ -40,11 +43,6 @@ RAIN_MAX_MM = 305.0                          # world-record hourly rainfall is ~
 SNOW_MAX_MM = 100.0
 VOLUME_MAX = 10_000                          # well above the observed max of 7,280
 
-# Used to keep the most severe weather report when one hour has several rows
-WEATHER_SEVERITY = {
-    "Clear": 0, "Clouds": 1, "Haze": 2, "Mist": 2, "Smoke": 2, "Drizzle": 3,
-    "Fog": 3, "Rain": 4, "Snow": 5, "Thunderstorm": 5, "Squall": 6,
-}
 
 
 class PipelineError(Exception):
@@ -299,6 +297,9 @@ def run(args: argparse.Namespace) -> None:
     validated = validate_schema(raw)
     cleaned = clean(validated)
     save_csv(cleaned, CLEAN_FILE)
+
+    features = feature_engineering.build_features(cleaned)
+    save_csv(features, FEATURES_FILE)
 
 
 def main(argv=None) -> int:
