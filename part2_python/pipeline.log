@@ -1,38 +1,38 @@
-2026-10-28 13:47:36 | INFO     | pipeline | Pipeline started (input=/mnt/attach/project-files/smart-city-traffic-capstone/data/Metro_Interstate_Traffic_Volume.csv, debug=False)
-2026-10-28 13:47:36 | INFO     | pipeline | Loaded raw file Metro_Interstate_Traffic_Volume.csv: 48204 rows x 9 columns
-2026-10-28 13:47:36 | INFO     | pipeline | Schema validated: all 9 expected columns present with usable types
-2026-10-28 13:47:36 | INFO     | pipeline | Checked holiday: values already consistent
-2026-10-28 13:47:36 | INFO     | pipeline | Checked weather_main: values already consistent
-2026-10-28 13:47:36 | WARNING  | pipeline | Standardised 1730 row(s) in weather_description (whitespace/case), e.g. ['SQUALLS', 'Sky is Clear']
-2026-10-28 13:47:36 | INFO     | pipeline | Parsed date_time: 2012-10-02 09:00:00 to 2018-09-30 23:00:00
-2026-10-28 13:47:36 | WARNING  | pipeline | Dropped 17 exact duplicate row(s)
-2026-10-28 13:47:36 | WARNING  | pipeline | Dropped 7612 row(s) that repeated an existing timestamp (kept the most severe weather report per hour)
-2026-10-28 13:47:36 | WARNING  | pipeline | Flagged 10 impossible temp value(s) outside 233.15-318.15 K (e.g. 0 K sensor faults); set to NaN for imputation
-2026-10-28 13:47:36 | WARNING  | pipeline | Flagged 1 impossible rain_1h value(s) outside 0-305.0 mm/h; set to NaN for imputation
-2026-10-28 13:47:36 | INFO     | pipeline | No impossible snow_1h values
-2026-10-28 13:47:36 | INFO     | pipeline | No impossible clouds_all values
-2026-10-28 13:47:36 | WARNING  | pipeline | Kept 2 row(s) with traffic_volume = 0 (possible sensor outage); they are flagged by is_zero_volume
-2026-10-28 13:47:36 | WARNING  | pipeline | Imputed 4 temp value(s) in month 01 with the monthly median 265.48
-2026-10-28 13:47:36 | WARNING  | pipeline | Imputed 6 temp value(s) in month 02 with the monthly median 265.89
-2026-10-28 13:47:36 | WARNING  | pipeline | Imputed 1 rain_1h value(s) in month 07 with the monthly median 0.00
-2026-10-28 13:47:36 | INFO     | pipeline | No missing snow_1h values to impute
-2026-10-28 13:47:36 | INFO     | pipeline | No missing clouds_all values to impute
-2026-10-28 13:47:36 | WARNING  | pipeline | Extended holiday labels from 00:00 to the full day: 1150 row(s) modified across 53 holiday date(s)
-2026-10-28 13:47:36 | WARNING  | pipeline | Found 12 gap(s) longer than 24 h in the hourly record (longest 307.8 days); gaps are left as-is, not interpolated
-2026-10-28 13:47:36 | INFO     | pipeline | Cleaning finished: 40575 rows x 10 columns
-2026-10-28 13:47:36 | INFO     | pipeline | Saved /mnt/attach/project-files/smart-city-traffic-capstone/data/processed/traffic_clean.csv (40575 rows x 10 columns)
-2026-10-28 13:47:36 | INFO     | feature_engineering | Feature engineering input shape: 40575 rows x 10 columns
-2026-10-28 13:47:36 | INFO     | feature_engineering | Added time features: year, month, hour, day_of_week, is_weekend, is_holiday, is_peak_hour and sin/cos encodings of hour, day_of_week and month
-2026-10-28 13:47:36 | INFO     | feature_engineering | Added weather features: temp_c, weather_severity, is_severe_weather, is_low_visibility, is_precipitation, is_freezing and 11 one-hot weather columns
-2026-10-28 13:47:36 | INFO     | feature_engineering | Added scaled features: temp_c_z (z-score), clouds_scaled (min-max), rain_scaled (log1p + min-max)
-2026-10-28 13:47:36 | INFO     | feature_engineering | Added congestion target from traffic_volume quartiles (Low/Medium/High/Severe) and is_congested (> 5500 vehicles)
-2026-10-28 13:47:36 | INFO     | feature_engineering | Feature engineering output shape: 40575 rows x 47 columns
-2026-10-28 13:47:37 | INFO     | pipeline | Saved /mnt/attach/project-files/smart-city-traffic-capstone/data/processed/traffic_features.csv (40575 rows x 47 columns)
-2026-10-28 13:47:38 | INFO     | visualizations | Saved figure /mnt/attach/project-files/smart-city-traffic-capstone/part2_python/figures/01_hourly_profile_weekday_weekend.png
-2026-10-28 13:47:38 | INFO     | visualizations | Saved figure /mnt/attach/project-files/smart-city-traffic-capstone/part2_python/figures/02_congestion_heatmap_hour_day.png
-2026-10-28 13:47:38 | INFO     | visualizations | Saved figure /mnt/attach/project-files/smart-city-traffic-capstone/part2_python/figures/03_peak_hour_volume_by_weather.png
-2026-10-28 13:47:38 | INFO     | visualizations | Saved figure /mnt/attach/project-files/smart-city-traffic-capstone/part2_python/figures/04_temperature_vs_traffic.png
-2026-10-28 13:47:38 | INFO     | visualizations | Saved figure /mnt/attach/project-files/smart-city-traffic-capstone/part2_python/figures/05_traffic_volume_distribution.png
-2026-10-28 13:47:38 | INFO     | visualizations | Saved figure /mnt/attach/project-files/smart-city-traffic-capstone/part2_python/figures/06_monthly_congestion_rate.png
-2026-10-28 13:47:38 | INFO     | visualizations | Generated 6 figures in /mnt/attach/project-files/smart-city-traffic-capstone/part2_python/figures
-2026-10-28 13:47:38 | INFO     | pipeline | Pipeline completed successfully
+2026-11-10 15:58:30 | INFO     | pipeline | Pipeline started (input=data/Metro_Interstate_Traffic_Volume.csv, debug=False)
+2026-11-10 15:58:31 | INFO     | pipeline | Loaded raw file Metro_Interstate_Traffic_Volume.csv: 48204 rows x 9 columns
+2026-11-10 15:58:31 | INFO     | pipeline | Schema validated: all 9 expected columns present with usable types
+2026-11-10 15:58:31 | INFO     | pipeline | Checked holiday: values already consistent
+2026-11-10 15:58:31 | INFO     | pipeline | Checked weather_main: values already consistent
+2026-11-10 15:58:31 | WARNING  | pipeline | Standardised 1730 row(s) in weather_description (whitespace/case), e.g. ['SQUALLS', 'Sky is Clear']
+2026-11-10 15:58:31 | INFO     | pipeline | Parsed date_time: 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-11-10 15:58:31 | WARNING  | pipeline | Dropped 17 exact duplicate row(s)
+2026-11-10 15:58:31 | WARNING  | pipeline | Dropped 7612 row(s) that repeated an existing timestamp (kept the most severe weather report per hour)
+2026-11-10 15:58:31 | WARNING  | pipeline | Flagged 10 impossible temp value(s) outside 233.15-318.15 K (e.g. 0 K sensor faults); set to NaN for imputation
+2026-11-10 15:58:31 | WARNING  | pipeline | Flagged 1 impossible rain_1h value(s) outside 0-305.0 mm/h; set to NaN for imputation
+2026-11-10 15:58:31 | INFO     | pipeline | No impossible snow_1h values
+2026-11-10 15:58:31 | INFO     | pipeline | No impossible clouds_all values
+2026-11-10 15:58:31 | WARNING  | pipeline | Kept 2 row(s) with traffic_volume = 0 (possible sensor outage); they are flagged by is_zero_volume
+2026-11-10 15:58:31 | WARNING  | pipeline | Imputed 4 temp value(s) in month 01 with the monthly median 265.48
+2026-11-10 15:58:31 | WARNING  | pipeline | Imputed 6 temp value(s) in month 02 with the monthly median 265.89
+2026-11-10 15:58:31 | WARNING  | pipeline | Imputed 1 rain_1h value(s) in month 07 with the monthly median 0.00
+2026-11-10 15:58:31 | INFO     | pipeline | No missing snow_1h values to impute
+2026-11-10 15:58:31 | INFO     | pipeline | No missing clouds_all values to impute
+2026-11-10 15:58:31 | WARNING  | pipeline | Extended holiday labels from 00:00 to the full day: 1150 row(s) modified across 53 holiday date(s)
+2026-11-10 15:58:31 | WARNING  | pipeline | Found 12 gap(s) longer than 24 h in the hourly record (longest 307.8 days); gaps are left as-is, not interpolated
+2026-11-10 15:58:31 | INFO     | pipeline | Cleaning finished: 40575 rows x 10 columns
+2026-11-10 15:58:31 | INFO     | pipeline | Saved data/processed/traffic_clean.csv (40575 rows x 10 columns)
+2026-11-10 15:58:31 | INFO     | feature_engineering | Feature engineering input shape: 40575 rows x 10 columns
+2026-11-10 15:58:31 | INFO     | feature_engineering | Added time features: year, month, hour, day_of_week, is_weekend, is_holiday, is_peak_hour and sin/cos encodings of hour, day_of_week and month
+2026-11-10 15:58:31 | INFO     | feature_engineering | Added weather features: temp_c, weather_severity, is_severe_weather, is_low_visibility, is_precipitation, is_freezing and 11 one-hot weather columns
+2026-11-10 15:58:31 | INFO     | feature_engineering | Added scaled features: temp_c_z (z-score), clouds_scaled (min-max), rain_scaled (log1p + min-max)
+2026-11-10 15:58:31 | INFO     | feature_engineering | Added congestion target from traffic_volume quartiles (Low/Medium/High/Severe) and is_congested (> 5500 vehicles)
+2026-11-10 15:58:31 | INFO     | feature_engineering | Feature engineering output shape: 40575 rows x 47 columns
+2026-11-10 15:58:32 | INFO     | pipeline | Saved data/processed/traffic_features.csv (40575 rows x 47 columns)
+2026-11-10 15:58:32 | INFO     | visualizations | Saved figure part2_python/figures/01_hourly_profile_weekday_weekend.png
+2026-11-10 15:58:32 | INFO     | visualizations | Saved figure part2_python/figures/02_congestion_heatmap_hour_day.png
+2026-11-10 15:58:32 | INFO     | visualizations | Saved figure part2_python/figures/03_peak_hour_volume_by_weather.png
+2026-11-10 15:58:32 | INFO     | visualizations | Saved figure part2_python/figures/04_temperature_vs_traffic.png
+2026-11-10 15:58:32 | INFO     | visualizations | Saved figure part2_python/figures/05_traffic_volume_distribution.png
+2026-11-10 15:58:33 | INFO     | visualizations | Saved figure part2_python/figures/06_monthly_congestion_rate.png
+2026-11-10 15:58:33 | INFO     | visualizations | Generated 6 figures in part2_python/figures
+2026-11-10 15:58:33 | INFO     | pipeline | Pipeline completed successfully
