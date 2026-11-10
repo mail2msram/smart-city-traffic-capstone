@@ -1,0 +1,7 @@
+task,version,mae,rmse,r2,train_seconds,accuracy,precision,recall,f1,roc_auc
+regression,v1_linear_regression,603.0652,773.6021,0.8469,0.0644,,,,,
+regression,v2_hist_gradient_boosting,235.6618,387.6969,0.9616,0.522,,,,,
+regression,v3_hist_gradient_boosting_tuned,235.2869,386.6122,0.9618,3.0528,,,,,
+classification,v1_logistic_regression,,,,0.7369,0.976,0.8019,0.9976,0.8891,0.9968
+classification,v2_hist_gradient_boosting,,,,0.8231,0.9866,0.8904,0.9822,0.9341,0.9978
+classification,v3_hist_gradient_boosting_tuned,,,,1.2666,0.9866,0.8904,0.9822,0.9341,0.9976
