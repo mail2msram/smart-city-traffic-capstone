@@ -76,7 +76,7 @@ def setup_logging(debug: bool = False, log_file: Path = LOG_FILE) -> None:
     root.addHandler(console)
     root.addHandler(file_handler)
     for noisy in ("matplotlib", "PIL", "mlflow", "alembic", "urllib3", "git", "shap",
-                  "numba", "tensorflow", "absl", "h5py", "httpx", "fontTools"):
+                  "numba", "tensorflow", "absl", "h5py", "httpx", "fontTools", "jax", "jax._src.xla_bridge"):
         logging.getLogger(noisy).setLevel(logging.WARNING)
 
 
