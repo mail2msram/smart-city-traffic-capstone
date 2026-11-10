@@ -1,0 +1,48 @@
+artifact_path: file:///home/user/smart-city-traffic-capstone/part3_machine_learning/mlflow/artifacts/proxy-risk-classification/models/m-2c6344b03e07449b8d440c63f0bebacd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.ensemble._hist_gradient_boosting.predictor.TreePredictor
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-2c6344b03e07449b8d440c63f0bebacd
+model_size_bytes: 1020276
+model_uuid: m-2c6344b03e07449b8d440c63f0bebacd
+prompts: null
+run_id: 190bac4b9cb54c09a561f89c5b9ca75e
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "hour_sin", "required": true}, {"type": "double",
+    "name": "hour_cos", "required": true}, {"type": "double", "name": "dow_sin", "required":
+    true}, {"type": "double", "name": "dow_cos", "required": true}, {"type": "double",
+    "name": "month_sin", "required": true}, {"type": "double", "name": "month_cos",
+    "required": true}, {"type": "long", "name": "is_weekend", "required": true}, {"type":
+    "long", "name": "is_holiday", "required": true}, {"type": "long", "name": "is_peak_hour",
+    "required": true}, {"type": "double", "name": "temp_c", "required": true}, {"type":
+    "long", "name": "clouds_all", "required": true}, {"type": "double", "name": "rain_1h",
+    "required": true}, {"type": "double", "name": "snow_1h", "required": true}, {"type":
+    "long", "name": "weather_severity", "required": true}, {"type": "long", "name":
+    "is_severe_weather", "required": true}, {"type": "long", "name": "is_low_visibility",
+    "required": true}, {"type": "long", "name": "is_precipitation", "required": true},
+    {"type": "long", "name": "is_freezing", "required": true}, {"type": "string",
+    "name": "weather_main", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-10 16:33:36.982703'

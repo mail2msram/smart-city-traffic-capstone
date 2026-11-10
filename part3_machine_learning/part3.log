@@ -1,0 +1,171 @@
+2026-11-10 16:33:15 | INFO     | train_supervised | Task 1: supervised models started
+2026-11-10 16:33:15 | INFO     | common | Loaded Part 2 features data/processed/traffic_features.csv: 40575 rows x 47 columns
+2026-11-10 16:33:15 | INFO     | common | Proxy accident-risk label created: 3134 of 40575 hours (7.7%) are high risk
+2026-11-10 16:33:15 | INFO     | common | Chronological split at 2017-10-01: train 31842 rows, test 8733 rows
+2026-11-10 16:33:16 | INFO     | train_supervised | Regression v1_linear_regression: MAE=603.1 RMSE=773.6 R2=0.8469 (fit 0.1s)
+2026-11-10 16:33:18 | INFO     | tracking | Created MLflow experiment 'traffic-volume-regression' (id 1) in part3_machine_learning/mlflow
+2026-11-10 16:33:18 | INFO     | tracking | MLflow run started: experiment=traffic-volume-regression run=v1_linear_regression id=e94334721fb94694996a524126801a14
+2026-11-10 16:33:22 | INFO     | tracking | Registered traffic_volume_regressor version 1 in the MLflow model registry
+2026-11-10 16:33:22 | INFO     | tracking | MLflow run finished: v1_linear_regression
+2026-11-10 16:33:22 | INFO     | train_supervised | Saved model part3_machine_learning/models/regressor_v1_linear_regression.joblib
+2026-11-10 16:33:22 | INFO     | train_supervised | Regression v2_hist_gradient_boosting: MAE=235.7 RMSE=387.7 R2=0.9616 (fit 0.5s)
+2026-11-10 16:33:22 | INFO     | tracking | MLflow run started: experiment=traffic-volume-regression run=v2_hist_gradient_boosting id=f4244ee5200e445d833c949fb5642e46
+2026-11-10 16:33:25 | INFO     | tracking | Registered traffic_volume_regressor version 2 in the MLflow model registry
+2026-11-10 16:33:25 | INFO     | tracking | MLflow run finished: v2_hist_gradient_boosting
+2026-11-10 16:33:25 | INFO     | train_supervised | Saved model part3_machine_learning/models/regressor_v2_hist_gradient_boosting.joblib
+2026-11-10 16:33:28 | INFO     | train_supervised | Regression v3_hist_gradient_boosting_tuned: MAE=235.3 RMSE=386.6 R2=0.9618 (fit 2.8s)
+2026-11-10 16:33:28 | INFO     | tracking | MLflow run started: experiment=traffic-volume-regression run=v3_hist_gradient_boosting_tuned id=debae5b641874ba5b7ae3a8d94398b36
+2026-11-10 16:33:32 | INFO     | tracking | Registered traffic_volume_regressor version 3 in the MLflow model registry
+2026-11-10 16:33:32 | INFO     | tracking | MLflow run finished: v3_hist_gradient_boosting_tuned
+2026-11-10 16:33:32 | INFO     | train_supervised | Saved model part3_machine_learning/models/regressor_v3_hist_gradient_boosting_tuned.joblib
+2026-11-10 16:33:32 | INFO     | train_supervised | Proxy label prevalence: train 7.2%, test 9.7%
+2026-11-10 16:33:33 | INFO     | train_supervised | Classification v1_logistic_regression: acc=0.976 prec=0.802 rec=0.998 F1=0.889 AUC=0.997
+2026-11-10 16:33:33 | INFO     | tracking | Created MLflow experiment 'proxy-risk-classification' (id 2) in part3_machine_learning/mlflow
+2026-11-10 16:33:33 | INFO     | tracking | MLflow run started: experiment=proxy-risk-classification run=v1_logistic_regression id=c2527208f0504389ba61908edf066701
+2026-11-10 16:33:36 | INFO     | tracking | Registered proxy_risk_classifier version 1 in the MLflow model registry
+2026-11-10 16:33:36 | INFO     | tracking | MLflow run finished: v1_logistic_regression
+2026-11-10 16:33:36 | INFO     | train_supervised | Saved model part3_machine_learning/models/classifier_v1_logistic_regression.joblib
+2026-11-10 16:33:36 | INFO     | train_supervised | Classification v2_hist_gradient_boosting: acc=0.987 prec=0.890 rec=0.982 F1=0.934 AUC=0.998
+2026-11-10 16:33:36 | INFO     | tracking | MLflow run started: experiment=proxy-risk-classification run=v2_hist_gradient_boosting id=190bac4b9cb54c09a561f89c5b9ca75e
+2026-11-10 16:33:40 | INFO     | tracking | Registered proxy_risk_classifier version 2 in the MLflow model registry
+2026-11-10 16:33:40 | INFO     | tracking | MLflow run finished: v2_hist_gradient_boosting
+2026-11-10 16:33:40 | INFO     | train_supervised | Saved model part3_machine_learning/models/classifier_v2_hist_gradient_boosting.joblib
+2026-11-10 16:33:41 | INFO     | train_supervised | Classification v3_hist_gradient_boosting_tuned: acc=0.987 prec=0.890 rec=0.982 F1=0.934 AUC=0.998
+2026-11-10 16:33:41 | INFO     | tracking | MLflow run started: experiment=proxy-risk-classification run=v3_hist_gradient_boosting_tuned id=20dcb0e459a945d0a5193a33095d8f8d
+2026-11-10 16:33:44 | INFO     | tracking | Registered proxy_risk_classifier version 3 in the MLflow model registry
+2026-11-10 16:33:44 | INFO     | tracking | MLflow run finished: v3_hist_gradient_boosting_tuned
+2026-11-10 16:33:44 | INFO     | train_supervised | Saved model part3_machine_learning/models/classifier_v3_hist_gradient_boosting_tuned.joblib
+2026-11-10 16:33:44 | INFO     | train_supervised | Saved figure part3_machine_learning/figures/p3_01_regression_actual_vs_predicted.png
+2026-11-10 16:33:44 | INFO     | train_supervised | Saved figure part3_machine_learning/figures/p3_02_classification_roc.png
+2026-11-10 16:33:45 | INFO     | train_supervised | Saved figure part3_machine_learning/figures/p3_03_classification_confusion_matrix.png
+2026-11-10 16:33:45 | INFO     | common | Saved part3_machine_learning/models/model_registry.json
+2026-11-10 16:33:45 | INFO     | train_supervised | Saved test predictions for monitoring and fairness analysis: part3_machine_learning/reports/test_predictions.csv (8733 rows)
+2026-11-10 16:33:45 | INFO     | train_supervised | Saved model comparison table part3_machine_learning/reports/supervised_metrics.csv
+2026-11-10 16:33:45 | INFO     | train_supervised | Task 1 finished
+2026-11-10 16:33:45 | INFO     | run_all | Step complete: Task 1 supervised models
+2026-11-10 16:33:45 | INFO     | unsupervised | Task 2: unsupervised learning started
+2026-11-10 16:33:45 | INFO     | common | Loaded Part 2 features data/processed/traffic_features.csv: 40575 rows x 47 columns
+2026-11-10 16:33:45 | INFO     | common | Proxy accident-risk label created: 3134 of 40575 hours (7.7%) are high risk
+2026-11-10 16:34:01 | INFO     | unsupervised | Chose k=8 for K-means (best silhouette among k>=4: 0.369)
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 1 (5637 hours): Low traffic, overnight (hours 01-04), weekday, fair weather; avg volume 865, 0% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 3 (4680 hours): Low traffic, overnight (hours 02-08), weekend, fair weather; avg volume 1206, 0% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 4 (4008 hours): Low traffic, overnight (hours 02-21), mixed days, bad weather; avg volume 1518, 0% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 5 (4859 hours): Moderate traffic, evening (hours 20-22), weekday, fair weather; avg volume 2530, 0% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 2 (5303 hours): High traffic, afternoon peak (hours 12-18), weekend, fair weather; avg volume 3924, 1% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 7 (4013 hours): High traffic, midday (hours 09-15), weekday, bad weather; avg volume 4914, 28% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 6 (6437 hours): Very high traffic, morning peak (hours 07-11), weekday, fair weather; avg volume 5192, 35% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Cluster 0 (5638 hours): Very high traffic, afternoon peak (hours 14-17), weekday, fair weather; avg volume 5439, 48% congested
+2026-11-10 16:34:02 | INFO     | unsupervised | Saved cluster profiles part3_machine_learning/reports/kmeans_clusters.csv
+2026-11-10 16:34:03 | INFO     | unsupervised | Saved figure part3_machine_learning/figures/p3_04_kmeans_clusters.png
+2026-11-10 16:34:03 | INFO     | tracking | Created MLflow experiment 'unsupervised' (id 3) in part3_machine_learning/mlflow
+2026-11-10 16:34:03 | INFO     | tracking | MLflow run started: experiment=unsupervised run=kmeans id=8f93070d257a498bacf5d00d1a1ab6a2
+2026-11-10 16:34:03 | INFO     | tracking | MLflow run finished: kmeans
+2026-11-10 16:34:03 | INFO     | unsupervised | Built 40575 transactions with 20 distinct items for association mining
+2026-11-10 16:34:03 | INFO     | unsupervised | Apriori found 608 frequent itemsets (min support 1%)
+2026-11-10 16:34:03 | INFO     | unsupervised | Kept 125 rules that predict a congestion level (confidence >= 0.5)
+2026-11-10 16:34:03 | INFO     | unsupervised | Saved top association rules part3_machine_learning/reports/association_rules_top.csv
+2026-11-10 16:34:03 | INFO     | unsupervised | Rule (lift 3.69): When it is Weekday, Cool (0-15C), AM peak (06-09), traffic is Severe congestion 92% of the time, 3.7x more often than the 25% base rate.
+2026-11-10 16:34:03 | INFO     | unsupervised | Rule (lift 3.62): When it is Weekend, Warm (>15C), PM peak (15-18), traffic is High congestion 91% of the time, 3.6x more often than the 25% base rate.
+2026-11-10 16:34:03 | INFO     | unsupervised | Rule (lift 3.62): When it is Weekday, AM peak (06-09), Low visibility, traffic is Severe congestion 90% of the time, 3.6x more often than the 25% base rate.
+2026-11-10 16:34:03 | INFO     | unsupervised | Rule (lift 3.55): When it is Weekday, AM peak (06-09), Rain/storm, traffic is Severe congestion 89% of the time, 3.5x more often than the 25% base rate.
+2026-11-10 16:34:03 | INFO     | unsupervised | Rule (lift 3.53): When it is Freezing (<=0C), Evening (19-21), Cloudy, traffic is Medium congestion 88% of the time, 3.5x more often than the 25% base rate.
+2026-11-10 16:34:03 | INFO     | unsupervised | Saved best rule per congestion level part3_machine_learning/reports/association_rules_by_level.csv
+2026-11-10 16:34:03 | INFO     | tracking | MLflow run started: experiment=unsupervised run=association_rules id=7a19b591f8944b7e8659cd15c02c0879
+2026-11-10 16:34:03 | INFO     | tracking | MLflow run finished: association_rules
+2026-11-10 16:34:03 | INFO     | common | Saved part3_machine_learning/reports/unsupervised_summary.json
+2026-11-10 16:34:03 | INFO     | unsupervised | Task 2 finished
+2026-11-10 16:34:03 | INFO     | run_all | Step complete: Task 2 unsupervised learning
+2026-11-10 16:34:03 | INFO     | deep_learning | Task 3: deep learning and explainability started
+2026-11-10 16:34:03 | INFO     | common | Loaded Part 2 features data/processed/traffic_features.csv: 40575 rows x 47 columns
+2026-11-10 16:34:03 | INFO     | common | Proxy accident-risk label created: 3134 of 40575 hours (7.7%) are high risk
+2026-11-10 16:34:03 | INFO     | deep_learning | Built 28871 valid 24-hour windows out of 40575 rows (windows across gaps are skipped)
+2026-11-10 16:34:03 | WARNING  | deep_learning | Skipped 11680 row(s) as forecast targets because the previous 24 hours were not complete
+2026-11-10 16:34:03 | INFO     | deep_learning | Baseline persistence_t-1: MAE=588.7 R2=0.8294
+2026-11-10 16:34:03 | INFO     | deep_learning | Baseline same_hour_yesterday_t-24: MAE=567.8 R2=0.7299
+2026-11-10 16:34:05 | INFO     | deep_learning | Training LSTM on 20567 windows, testing on 8304 (epochs=40)
+2026-11-10 16:34:17 | INFO     | deep_learning | LSTM next-hour: MAE=195.1 RMSE=306.4 R2=0.9760 (13 epochs, 12s)
+2026-11-10 16:34:17 | INFO     | deep_learning | Saved model part3_machine_learning/models/lstm_next_hour.keras
+2026-11-10 16:34:17 | INFO     | tracking | Created MLflow experiment 'deep-learning-lstm' (id 4) in part3_machine_learning/mlflow
+2026-11-10 16:34:17 | INFO     | tracking | MLflow run started: experiment=deep-learning-lstm run=lstm_next_hour id=38175e68f74d46a2b40350af9d0ac1db
+2026-11-10 16:34:18 | INFO     | tracking | MLflow run finished: lstm_next_hour
+2026-11-10 16:34:18 | INFO     | deep_learning | Tree twin (same next-hour problem, lag features): MAE=149.9 R2=0.9861
+2026-11-10 16:34:18 | INFO     | deep_learning | Saved model part3_machine_learning/models/tree_twin_next_hour.joblib
+2026-11-10 16:34:18 | INFO     | tracking | MLflow run started: experiment=deep-learning-lstm run=tree_twin_next_hour id=1a48916578a44a63be65ff1b80285cb4
+2026-11-10 16:34:18 | INFO     | tracking | MLflow run finished: tree_twin_next_hour
+2026-11-10 16:34:18 | INFO     | deep_learning | Saved figure part3_machine_learning/figures/p3_05_lstm_forecast_week.png
+2026-11-10 16:34:20 | INFO     | deep_learning | SHAP (TreeExplainer) top drivers for 07_tree_twin: lag_1 (1,293), hour_cos (548), lag_24 (126), hour_sin (108), lag_2 (65)
+2026-11-10 16:34:20 | INFO     | deep_learning | Saved figure part3_machine_learning/figures/p3_07_tree_twin_shap_summary.png
+2026-11-10 16:34:32 | INFO     | deep_learning | SHAP (TreeExplainer) top drivers for 06_task1_regressor: hour_cos (1,460), hour_sin (529), is_peak_hour (401), dow_sin (103), dow_cos (73)
+2026-11-10 16:34:32 | INFO     | deep_learning | Saved figure part3_machine_learning/figures/p3_06_task1_regressor_shap_summary.png
+2026-11-10 16:34:32 | INFO     | common | Saved part3_machine_learning/reports/deep_learning_summary.json
+2026-11-10 16:34:32 | INFO     | deep_learning | Task 3 finished
+2026-11-10 16:34:32 | INFO     | run_all | Step complete: Task 3 LSTM + SHAP
+2026-11-10 16:34:32 | INFO     | recommender | Recommender invoked with {'day_type': 'weekday', 'date': None, 'weather': 'Clouds', 'temp_c': None, 'from_hour': 6, 'to_hour': 20, 'duration': 1, 'scenarios': True, 'json': False}
+2026-11-10 16:34:32 | INFO     | recommender | Loaded production regressor v3_hist_gradient_boosting_tuned
+2026-11-10 16:34:33 | INFO     | common | Loaded Part 2 features data/processed/traffic_features.csv: 40575 rows x 47 columns
+2026-11-10 16:34:33 | INFO     | common | Proxy accident-risk label created: 3134 of 40575 hours (7.7%) are high risk
+2026-11-10 16:34:33 | INFO     | recommender | No temperature given; using the historical median for month 10: 9.7 C
+2026-11-10 16:34:33 | INFO     | recommender | Recommendation: weekday  weather=Clouds window=06-20 best=20:00-21:00
+2026-11-10 16:34:33 | INFO     | recommender | No temperature given; using the historical median for month 10: 9.7 C
+2026-11-10 16:34:33 | INFO     | recommender | Recommendation: weekday  weather=Clouds window=06-10 best=10:00-11:00
+2026-11-10 16:34:33 | INFO     | recommender | No temperature given; using the historical median for month 10: 9.7 C
+2026-11-10 16:34:33 | INFO     | recommender | Recommendation: weekday  weather=Clouds window=14-19 best=19:00-20:00
+2026-11-10 16:34:33 | INFO     | recommender | Recommendation: weekday  weather=Snow window=06-20 best=20:00-21:00
+2026-11-10 16:34:33 | INFO     | recommender | Recommendation: weekday  weather=Rain window=06-20 best=19:00-21:00
+2026-11-10 16:34:33 | INFO     | recommender | Recommendation: weekend  weather=Clear window=08-22 best=21:00-23:00
+2026-11-10 16:34:33 | INFO     | recommender | No temperature given; using the historical median for month 10: 9.7 C
+2026-11-10 16:34:33 | INFO     | recommender | Recommendation: holiday  weather=Clear window=06-20 best=06:00-07:00
+2026-11-10 16:34:33 | INFO     | recommender | Saved scenario recommendations part3_machine_learning/reports/recommendations.md
+2026-11-10 16:34:33 | INFO     | run_all | Step complete: Task 5 recommendation scenarios
+2026-11-10 16:34:33 | INFO     | monitor | Task 6.4-6.5: monitoring started
+2026-11-10 16:34:33 | INFO     | common | Loaded Part 2 features data/processed/traffic_features.csv: 40575 rows x 47 columns
+2026-11-10 16:34:33 | INFO     | common | Proxy accident-risk label created: 3134 of 40575 hours (7.7%) are high risk
+2026-11-10 16:34:33 | INFO     | monitor | Acceptance MAE for v3_hist_gradient_boosting_tuned (Oct-Dec 2017): 277.1
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring PASS for batch 2017-10 (MAE 216)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2017-11: psi_temp_c=0.36 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2017-12: psi_temp_c=0.33 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2018-01: psi_weather_main=0.31 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2018-02: psi_temp_c=0.28 (WATCH); psi_weather_main=0.31 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2018-03: psi_temp_c=0.76 (WATCH); psi_weather_main=0.30 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2018-04: psi_temp_c=0.75 (WATCH); psi_weather_main=0.58 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2018-05: psi_temp_c=0.55 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring PASS for batch 2018-06 (MAE 163)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring PASS for batch 2018-07 (MAE 207)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring WATCH for batch 2018-08: psi_weather_main=0.28 (WATCH)
+2026-11-10 16:34:33 | INFO     | monitor | Monitoring PASS for batch 2018-09 (MAE 187)
+2026-11-10 16:34:34 | WARNING  | monitor | Simulated incident batch created: 744 rows, +12 C temperature offset, peak-hour volume cut to 45-60% (lane closure)
+2026-11-10 16:34:34 | WARNING  | monitor | Monitoring ALERT for batch 2018-10 (simulated incident): mae_ratio=3.40 (ALERT); psi_temp_c=4.94 (ALERT); psi_traffic_volume=0.35 (WATCH)
+2026-11-10 16:34:34 | INFO     | common | Saved part3_machine_learning/monitoring/monitoring_report.json
+2026-11-10 16:34:34 | INFO     | monitor | Saved monitoring dashboard part3_machine_learning/monitoring/status_dashboard.html
+2026-11-10 16:34:34 | INFO     | monitor | Saved figure part3_machine_learning/figures/p3_08_monitoring.png
+2026-11-10 16:34:34 | INFO     | monitor | Monitoring summary: {'PASS': 4, 'WATCH': 8, 'ALERT': 1}
+2026-11-10 16:34:34 | INFO     | monitor | Monitoring finished
+2026-11-10 16:34:34 | INFO     | run_all | Step complete: Task 6 monitoring
+2026-11-10 16:34:34 | INFO     | fairness | Task 7: fairness and error-distribution analysis started
+2026-11-10 16:34:34 | INFO     | fairness | Loaded part3_machine_learning/reports/test_predictions.csv: 8733 rows
+2026-11-10 16:34:34 | INFO     | fairness | Saved segment metrics part3_machine_learning/reports/fairness_metrics.csv (overall MAE 235.3)
+2026-11-10 16:34:34 | WARNING  | fairness | Uneven error: weather_group=Snow has MAE 460 (2.0x overall, 804 hours)
+2026-11-10 16:34:34 | WARNING  | fairness | Uneven error: day_type=Holiday has MAE 458 (1.9x overall, 263 hours)
+2026-11-10 16:34:34 | WARNING  | fairness | Uneven error: hour_band=4 PM peak 15-18 has MAE 329 (1.4x overall, 1457 hours)
+2026-11-10 16:34:34 | INFO     | fairness | Saved figure part3_machine_learning/figures/p3_09_error_by_segment.png
+2026-11-10 16:34:34 | INFO     | common | Saved part3_machine_learning/reports/fairness_summary.json
+2026-11-10 16:34:34 | INFO     | fairness | Task 7 analysis finished
+2026-11-10 16:34:34 | INFO     | run_all | Step complete: Task 7 error distribution
+2026-11-10 16:34:34 | INFO     | run_all | All Part 3 steps completed
+2026-11-10 16:34:37 | INFO     | _client | HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-11-10 16:34:38 | INFO     | app | Loaded regression model v3_hist_gradient_boosting_tuned
+2026-11-10 16:34:38 | INFO     | app | predict/volume 2018-10-03 07:00:00 Clouds -> 6275
+2026-11-10 16:34:38 | INFO     | _client | HTTP Request: POST http://testserver/predict/volume "HTTP/1.1 200 OK"
+2026-11-10 16:34:38 | INFO     | app | predict/volume 2018-10-03 03:00:00 Clear -> 359
+2026-11-10 16:34:38 | INFO     | _client | HTTP Request: POST http://testserver/predict/volume "HTTP/1.1 200 OK"
+2026-11-10 16:34:38 | INFO     | app | Loaded classification model v2_hist_gradient_boosting
+2026-11-10 16:34:38 | INFO     | app | predict/risk 2018-10-03 16:00:00 Fog -> 1.000
+2026-11-10 16:34:38 | INFO     | _client | HTTP Request: POST http://testserver/predict/risk "HTTP/1.1 200 OK"
+2026-11-10 16:34:38 | INFO     | _client | HTTP Request: POST http://testserver/predict/volume "HTTP/1.1 422 Unprocessable Content"
+2026-11-10 16:34:38 | INFO     | common | Loaded Part 2 features data/processed/traffic_features.csv: 40575 rows x 47 columns
+2026-11-10 16:34:38 | INFO     | common | Proxy accident-risk label created: 3134 of 40575 hours (7.7%) are high risk
+2026-11-10 16:34:38 | INFO     | recommender | No temperature given; using the historical median for month 10: 9.7 C
+2026-11-10 16:34:38 | INFO     | recommender | Recommendation: weekday  weather=Clouds window=06-10 best=10:00-11:00
+2026-11-10 16:34:38 | INFO     | _client | HTTP Request: GET http://testserver/recommend?day_type=weekday&from_hour=6&to_hour=10 "HTTP/1.1 200 OK"
+2026-11-10 16:34:38 | INFO     | _client | HTTP Request: GET http://testserver/monitoring/status "HTTP/1.1 200 OK"
+2026-11-10 16:34:38 | INFO     | test_api | Saved sample API responses sample_responses.md

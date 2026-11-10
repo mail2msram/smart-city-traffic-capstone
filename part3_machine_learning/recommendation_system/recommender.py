@@ -221,7 +221,7 @@ def main(argv=None) -> int:
         model, version = load_model()
         history = load_features()
         if args.scenarios:
-            print(f"Wrote {rel(write_scenarios(model, version, history))}")
+            write_scenarios(model, version, history)
             return 0
         req = Request(args.day_type, args.weather, args.temp_c, args.from_hour, args.to_hour,
                       args.duration, args.date)

@@ -12,7 +12,7 @@ Response (200):
     "regression": "v3_hist_gradient_boosting_tuned",
     "classification": "v2_hist_gradient_boosting"
   },
-  "registry_generated_at": "2026-11-10T16:27:41Z"
+  "registry_generated_at": "2026-11-10T16:33:45Z"
 }
 ```
 
@@ -152,6 +152,6 @@ Response (200):
     "ALERT": 1
   },
   "model_version": "v3_hist_gradient_boosting_tuned",
-  "generated_at": "2026-11-10T16:27:58Z"
+  "generated_at": "2026-11-10T16:34:34Z"
 }
 ```

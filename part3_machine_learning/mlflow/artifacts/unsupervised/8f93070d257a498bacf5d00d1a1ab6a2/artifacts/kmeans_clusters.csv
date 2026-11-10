@@ -1,0 +1,9 @@
+cluster,hours,avg_volume,mean_hour,hour_iqr,avg_weather_severity,weekend_share,congested_share,top_weather,description
+1,5637,865.065,2.5,01-04,0.682,0.0,0.0,"Clear, Clouds","Low traffic, overnight (hours 01-04), weekday, fair weather"
+3,4680,1206.075,3.2,02-08,0.898,1.0,0.0,"Clear, Clouds","Low traffic, overnight (hours 02-08), weekend, fair weather"
+4,4008,1518.257,0.2,02-21,4.434,0.242,0.0,"Rain, Snow","Low traffic, overnight (hours 02-21), mixed days, bad weather"
+5,4859,2530.339,21.0,20-22,0.618,0.0,0.0,"Clouds, Clear","Moderate traffic, evening (hours 20-22), weekday, fair weather"
+2,5303,3923.619,15.2,12-18,0.894,1.0,0.008,"Clouds, Clear","High traffic, afternoon peak (hours 12-18), weekend, fair weather"
+7,4013,4913.701,11.9,09-15,4.444,0.16,0.278,"Rain, Snow","High traffic, midday (hours 09-15), weekday, bad weather"
+6,6437,5192.443,9.0,07-11,0.81,0.0,0.35,"Clouds, Clear","Very high traffic, morning peak (hours 07-11), weekday, fair weather"
+0,5638,5439.493,15.5,14-17,0.726,0.0,0.479,"Clouds, Clear","Very high traffic, afternoon peak (hours 14-17), weekday, fair weather"

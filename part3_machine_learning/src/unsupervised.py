@@ -95,7 +95,7 @@ def kmeans_clusters(df: pd.DataFrame) -> dict:
     prof.round(3).to_csv(path, index=False)
     logger.info("Saved cluster profiles %s", rel(path))
 
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4))
     axes[0].plot(scores["k"], scores["silhouette"], marker="o", color="#2a78d6")
     axes[0].axvline(k, color="#9a9893", ls="--", lw=1)
     axes[0].set(title="Silhouette score by k", xlabel="Number of clusters k", ylabel="Silhouette")
@@ -107,7 +107,7 @@ def kmeans_clusters(df: pd.DataFrame) -> dict:
         axes[1].scatter(s["hour"] + jitter, s["traffic_volume"], s=4, alpha=0.5, color=colors(i),
                         label=f"C{cid}: {', '.join(prof.loc[i, 'description'].split(', ')[:2])}")
     axes[1].set(title=f"K-means traffic regimes (k={k})", xlabel="Hour of day", ylabel="Vehicles per hour")
-    axes[1].legend(frameon=False, fontsize=7, markerscale=3, loc="upper left")
+    axes[1].legend(frameon=False, fontsize=7, markerscale=3, loc="upper left", bbox_to_anchor=(1.01, 1))
     path = FIGURES_DIR / "p3_04_kmeans_clusters.png"
     fig.savefig(path, dpi=150, bbox_inches="tight"); plt.close(fig)
     logger.info("Saved figure %s", rel(path))

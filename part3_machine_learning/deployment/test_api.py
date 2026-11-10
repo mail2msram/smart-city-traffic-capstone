@@ -5,6 +5,7 @@ Run from the repository root:
     python part3_machine_learning/deployment/test_api.py      # also writes sample_responses.md
 """
 import json
+import logging
 import sys
 from pathlib import Path
 
@@ -12,6 +13,8 @@ from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from app import app  # noqa: E402
+
+logger = logging.getLogger(__name__)
 
 client = TestClient(app)
 PEAK = {"date_time": "2018-10-03T07:00:00", "weather_main": "Clouds", "temp_c": 8}
@@ -52,6 +55,8 @@ def test_recommend_and_monitoring():
 
 
 if __name__ == "__main__":
+    from common import setup_logging
+    setup_logging()
     calls = [("GET", "/health", None), ("POST", "/predict/volume", PEAK), ("POST", "/predict/volume", NIGHT),
              ("POST", "/predict/risk", FOG_PEAK), ("POST", "/predict/volume", {**PEAK, "weather_main": "Banana"}),
              ("GET", "/recommend?day_type=weekday&from_hour=6&to_hour=10", None),
@@ -66,4 +71,4 @@ if __name__ == "__main__":
         out += [f"Response ({r.status_code}):", "```json", json.dumps(r.json(), indent=2)[:1500], "```", ""]
     path = Path(__file__).resolve().parent / "sample_responses.md"
     path.write_text("\n".join(out), encoding="utf-8")
-    print(f"Wrote {path.name}")
+    logger.info("Saved sample API responses %s", path.name)

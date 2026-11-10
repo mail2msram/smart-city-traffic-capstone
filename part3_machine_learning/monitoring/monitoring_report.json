@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T16:27:58Z",
+  "generated_at": "2026-11-10T16:34:34Z",
   "model_version": "v3_hist_gradient_boosting_tuned",
   "acceptance_mae": 277.1369149370002,
   "thresholds": {
