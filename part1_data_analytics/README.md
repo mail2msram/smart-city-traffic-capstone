@@ -8,7 +8,7 @@
 | `statistics/stats_probability.py` → `statistics_results.md` | Descriptive stats, correlation, probabilities, odds ratio, independence test, expected Power BI values | 2, 3 |
 | `powerbi/powerbi_build_guide.md` | Power Query (M) script, DAX measures, visual layout and expected values | 4 |
 | `powerbi/traffic_dashboard.pbix` | *(to be built in Power BI Desktop)* | 4 |
-| `insights_report.md` / `.docx` | 1–2 page Data Analytics Insights Report (export to PDF for submission) | Deliverable 4 |
+| `insights_report.md` / `.docx` / `.pdf` | 2-page Data Analytics Insights Report (PDF is the submission copy) | Deliverable 4 |
 
 ## How to run
 
