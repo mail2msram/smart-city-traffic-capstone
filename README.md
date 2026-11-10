@@ -4,9 +4,11 @@ This repository holds an end-to-end analytics and AI project on hourly westbound
 
 | Part | Folder | Status |
 |---|---|---|
-| 1 – Data Analytics (SQL, statistics, probability, Power BI) | [`part1_data_analytics/`](part1_data_analytics/README.md) | SQL, statistics and report drafted; Power BI `.pbix` still to be built in Power BI Desktop |
+| 1 – Data Analytics (SQL, statistics, probability, Power BI) | [`part1_data_analytics/`](part1_data_analytics/README.md) | Complete except the Power BI `.pbix`, which must be built in Power BI Desktop from `powerbi/powerbi_build_guide.md` |
 | 2 – Python pipeline, features, figures, CLI | [`part2_python/`](part2_python/README.md) | Complete |
-| 3 – Machine learning, MLOps, responsible AI | `part3_machine_learning/` | Not started |
+| 3 – Machine learning, MLOps, responsible AI | [`part3_machine_learning/`](part3_machine_learning/README.md) | Complete |
+
+Final report: [`final_capstone_report.pdf`](final_capstone_report.pdf) (source: `final_capstone_report.md`). The requirement-by-requirement check against the brief is in [`docs/brief_compliance_checklist.md`](docs/brief_compliance_checklist.md).
 
 ```
 smart-city-traffic-capstone/
@@ -15,6 +17,8 @@ smart-city-traffic-capstone/
 ├── part1_data_analytics/
 ├── part2_python/
 ├── part3_machine_learning/
+├── docs/brief_compliance_checklist.md
+├── final_capstone_report.md / .docx / .pdf
 └── requirements.txt
 ```
 
@@ -24,7 +28,9 @@ smart-city-traffic-capstone/
 pip install -r requirements.txt
 python part1_data_analytics/sql/load_to_sqlite.py && python part1_data_analytics/sql/run_queries.py
 python part1_data_analytics/statistics/stats_probability.py
-cd part2_python && python pipeline.py && python cli_app/traffic_cli.py compare
+python part2_python/pipeline.py && python part2_python/cli_app/traffic_cli.py compare
+python part3_machine_learning/run_all.py --fresh
+python -m pytest part2_python/tests part3_machine_learning/deployment/test_api.py -q
 ```
 
-No accident dataset was supplied. Part 3 will use the documented **proxy** accident-risk label described in the brief.
+No accident dataset was supplied or sourced. Part 3 uses the documented **proxy** accident-risk label described in the brief (high/severe congestion during severe or low-visibility weather). It is not a prediction of real accidents.
