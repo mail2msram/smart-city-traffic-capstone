@@ -1,0 +1,228 @@
+{
+  "kmeans": {
+    "k": 8,
+    "profiles": [
+      {
+        "cluster": 1,
+        "hours": 5637,
+        "avg_volume": 865.0645733546213,
+        "mean_hour": 2.5,
+        "hour_iqr": "01-04",
+        "avg_weather_severity": 0.6822778073443321,
+        "weekend_share": 0.0,
+        "congested_share": 0.0,
+        "top_weather": "Clear, Clouds",
+        "description": "Low traffic, overnight (hours 01-04), weekday, fair weather"
+      },
+      {
+        "cluster": 3,
+        "hours": 4680,
+        "avg_volume": 1206.075,
+        "mean_hour": 3.2,
+        "hour_iqr": "02-08",
+        "avg_weather_severity": 0.8982905982905983,
+        "weekend_share": 1.0,
+        "congested_share": 0.0,
+        "top_weather": "Clear, Clouds",
+        "description": "Low traffic, overnight (hours 02-08), weekend, fair weather"
+      },
+      {
+        "cluster": 4,
+        "hours": 4008,
+        "avg_volume": 1518.2572355289421,
+        "mean_hour": 0.2,
+        "hour_iqr": "02-21",
+        "avg_weather_severity": 4.4336327345309385,
+        "weekend_share": 0.24176646706586827,
+        "congested_share": 0.0,
+        "top_weather": "Rain, Snow",
+        "description": "Low traffic, overnight (hours 02-21), mixed days, bad weather"
+      },
+      {
+        "cluster": 5,
+        "hours": 4859,
+        "avg_volume": 2530.3393702407902,
+        "mean_hour": 21.0,
+        "hour_iqr": "20-22",
+        "avg_weather_severity": 0.6182342045688414,
+        "weekend_share": 0.0,
+        "congested_share": 0.0,
+        "top_weather": "Clouds, Clear",
+        "description": "Moderate traffic, evening (hours 20-22), weekday, fair weather"
+      },
+      {
+        "cluster": 2,
+        "hours": 5303,
+        "avg_volume": 3923.618894965114,
+        "mean_hour": 15.2,
+        "hour_iqr": "12-18",
+        "avg_weather_severity": 0.8942108240618518,
+        "weekend_share": 1.0,
+        "congested_share": 0.00792004525740147,
+        "top_weather": "Clouds, Clear",
+        "description": "High traffic, afternoon peak (hours 12-18), weekend, fair weather"
+      },
+      {
+        "cluster": 7,
+        "hours": 4013,
+        "avg_volume": 4913.700722651383,
+        "mean_hour": 11.9,
+        "hour_iqr": "09-15",
+        "avg_weather_severity": 4.44355843508597,
+        "weekend_share": 0.1604784450535759,
+        "congested_share": 0.2783453775230501,
+        "top_weather": "Rain, Snow",
+        "description": "High traffic, midday (hours 09-15), weekday, bad weather"
+      },
+      {
+        "cluster": 6,
+        "hours": 6437,
+        "avg_volume": 5192.443063538915,
+        "mean_hour": 9.0,
+        "hour_iqr": "07-11",
+        "avg_weather_severity": 0.8100046605561597,
+        "weekend_share": 0.0,
+        "congested_share": 0.34954171197762934,
+        "top_weather": "Clouds, Clear",
+        "description": "Very high traffic, morning peak (hours 07-11), weekday, fair weather"
+      },
+      {
+        "cluster": 0,
+        "hours": 5638,
+        "avg_volume": 5439.492905285562,
+        "mean_hour": 15.5,
+        "hour_iqr": "14-17",
+        "avg_weather_severity": 0.7263213905640298,
+        "weekend_share": 0.0,
+        "congested_share": 0.4785384888258248,
+        "top_weather": "Clouds, Clear",
+        "description": "Very high traffic, afternoon peak (hours 14-17), weekday, fair weather"
+      }
+    ]
+  },
+  "association_rules": {
+    "n_rules": 125,
+    "top": [
+      {
+        "antecedents": "day=Weekday AND temp=Cool (0-15C) AND time=AM peak (06-09)",
+        "consequents": "congestion=Severe",
+        "support": 0.0379,
+        "confidence": 0.9221,
+        "lift": 3.6889,
+        "plain_language": "When it is Weekday, Cool (0-15C), AM peak (06-09), traffic is Severe congestion 92% of the time, 3.7x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekend AND temp=Warm (>15C) AND time=PM peak (15-18)",
+        "consequents": "congestion=High",
+        "support": 0.0209,
+        "confidence": 0.9062,
+        "lift": 3.6243,
+        "plain_language": "When it is Weekend, Warm (>15C), PM peak (15-18), traffic is High congestion 91% of the time, 3.6x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekday AND time=AM peak (06-09) AND weather=Low visibility",
+        "consequents": "congestion=Severe",
+        "support": 0.0151,
+        "confidence": 0.904,
+        "lift": 3.6166,
+        "plain_language": "When it is Weekday, AM peak (06-09), Low visibility, traffic is Severe congestion 90% of the time, 3.6x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekday AND time=AM peak (06-09) AND weather=Rain/storm",
+        "consequents": "congestion=Severe",
+        "support": 0.0155,
+        "confidence": 0.887,
+        "lift": 3.5486,
+        "plain_language": "When it is Weekday, AM peak (06-09), Rain/storm, traffic is Severe congestion 89% of the time, 3.5x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "temp=Freezing (<=0C) AND time=Evening (19-21) AND weather=Cloudy",
+        "consequents": "congestion=Medium",
+        "support": 0.012,
+        "confidence": 0.8834,
+        "lift": 3.5336,
+        "plain_language": "When it is Freezing (<=0C), Evening (19-21), Cloudy, traffic is Medium congestion 88% of the time, 3.5x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "temp=Freezing (<=0C) AND time=Evening (19-21)",
+        "consequents": "congestion=Medium",
+        "support": 0.0279,
+        "confidence": 0.8749,
+        "lift": 3.4995,
+        "plain_language": "When it is Freezing (<=0C), Evening (19-21), traffic is Medium congestion 87% of the time, 3.5x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekday AND temp=Freezing (<=0C) AND time=Evening (19-21)",
+        "consequents": "congestion=Medium",
+        "support": 0.0188,
+        "confidence": 0.8719,
+        "lift": 3.4873,
+        "plain_language": "When it is Weekday, Freezing (<=0C), Evening (19-21), traffic is Medium congestion 87% of the time, 3.5x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekend AND time=PM peak (15-18) AND weather=Cloudy",
+        "consequents": "congestion=High",
+        "support": 0.019,
+        "confidence": 0.866,
+        "lift": 3.4635,
+        "plain_language": "When it is Weekend, PM peak (15-18), Cloudy, traffic is High congestion 87% of the time, 3.5x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekday AND time=AM peak (06-09) AND weather=Clear",
+        "consequents": "congestion=Severe",
+        "support": 0.0284,
+        "confidence": 0.8656,
+        "lift": 3.4631,
+        "plain_language": "When it is Weekday, AM peak (06-09), Clear, traffic is Severe congestion 87% of the time, 3.5x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekend AND time=PM peak (15-18) AND weather=Clear",
+        "consequents": "congestion=High",
+        "support": 0.012,
+        "confidence": 0.8619,
+        "lift": 3.4474,
+        "plain_language": "When it is Weekend, PM peak (15-18), Clear, traffic is High congestion 86% of the time, 3.4x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekend AND temp=Warm (>15C) AND time=Midday (10-14)",
+        "consequents": "congestion=High",
+        "support": 0.0222,
+        "confidence": 0.8563,
+        "lift": 3.4249,
+        "plain_language": "When it is Weekend, Warm (>15C), Midday (10-14), traffic is High congestion 86% of the time, 3.4x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekend AND time=PM peak (15-18)",
+        "consequents": "congestion=High",
+        "support": 0.0402,
+        "confidence": 0.8522,
+        "lift": 3.4085,
+        "plain_language": "When it is Weekend, PM peak (15-18), traffic is High congestion 85% of the time, 3.4x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekday AND time=AM peak (06-09)",
+        "consequents": "congestion=Severe",
+        "support": 0.0955,
+        "confidence": 0.8489,
+        "lift": 3.3961,
+        "plain_language": "When it is Weekday, AM peak (06-09), traffic is Severe congestion 85% of the time, 3.4x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "time=Evening (19-21) AND weather=Rain/storm",
+        "consequents": "congestion=Medium",
+        "support": 0.0161,
+        "confidence": 0.8468,
+        "lift": 3.3869,
+        "plain_language": "When it is Evening (19-21), Rain/storm, traffic is Medium congestion 85% of the time, 3.4x more often than the 25% base rate."
+      },
+      {
+        "antecedents": "day=Weekday AND time=AM peak (06-09) AND weather=Cloudy",
+        "consequents": "congestion=Severe",
+        "support": 0.0313,
+        "confidence": 0.8446,
+        "lift": 3.3791,
+        "plain_language": "When it is Weekday, AM peak (06-09), Cloudy, traffic is Severe congestion 84% of the time, 3.4x more often than the 25% base rate."
+      }
+    ]
+  }
+}
