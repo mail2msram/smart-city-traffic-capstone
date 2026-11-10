@@ -1,0 +1,41 @@
+{
+  "overall_mae": 235.28694781385545,
+  "worst_segments": [
+    {
+      "dimension": "weather_group",
+      "segment": "Snow",
+      "hours": 804,
+      "mae": 459.83,
+      "bias": 148.233,
+      "mape_daytime": 0.237,
+      "risk_positives": 360,
+      "risk_recall": 0.983,
+      "risk_fpr": 0.178,
+      "mae_vs_overall": 1.954
+    },
+    {
+      "dimension": "day_type",
+      "segment": "Holiday",
+      "hours": 263,
+      "mae": 458.39,
+      "bias": 105.439,
+      "mape_daytime": 0.264,
+      "risk_positives": 21,
+      "risk_recall": 0.952,
+      "risk_fpr": 0.083,
+      "mae_vs_overall": 1.948
+    },
+    {
+      "dimension": "hour_band",
+      "segment": "4 PM peak 15-18",
+      "hours": 1457,
+      "mae": 329.408,
+      "bias": -54.927,
+      "mape_daytime": 0.08,
+      "risk_positives": 203,
+      "risk_recall": 0.985,
+      "risk_fpr": 0.022,
+      "mae_vs_overall": 1.4
+    }
+  ]
+}
