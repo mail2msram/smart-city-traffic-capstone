@@ -186,7 +186,7 @@ def save_figures(test: pd.DataFrame, reg: list[dict], clf: list[dict]) -> None:
     logger.info("Saved figure %s", rel(path))
 
 
-def write_outputs(test: pd.DataFrame, reg: list[dict], clf: list[dict]) -> None:
+def write_outputs(test: pd.DataFrame, reg: list[dict], clf: list[dict], quartiles: list[float]) -> None:
     best_reg = max(reg, key=lambda r: r["metrics"]["r2"])
     best_clf = max(clf, key=lambda r: r["metrics"]["f1"])
     trained_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -195,6 +195,7 @@ def write_outputs(test: pd.DataFrame, reg: list[dict], clf: list[dict]) -> None:
         "feature_set": MODEL_FEATURES,
         "split": {"train": "2012-10-02 to 2017-09-30", "test": "2017-10-01 to 2018-09-30"},
         "production": {"regression": best_reg["version"], "classification": best_clf["version"]},
+        "congestion_quartiles": quartiles,
         "versions": [{k: v for k, v in r.items() if k not in ("pred", "proba")} for r in reg + clf],
     }
     save_json(registry, MODELS_DIR / "model_registry.json")
@@ -233,7 +234,8 @@ def main(argv=None) -> int:
         reg = train_regressors(train, test)
         clf = train_classifiers(train, test)
         save_figures(test.reset_index(drop=True), reg, clf)
-        write_outputs(test.reset_index(drop=True), reg, clf)
+        quartiles = [float(q) for q in df["traffic_volume"].quantile([0.25, 0.5, 0.75])]
+        write_outputs(test.reset_index(drop=True), reg, clf, quartiles)
     except Part3Error as exc:
         logger.error("Supervised training stopped: %s", exc, exc_info=True)
         return 1

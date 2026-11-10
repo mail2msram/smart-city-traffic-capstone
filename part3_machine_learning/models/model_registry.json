@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T16:23:28Z",
+  "generated_at": "2026-11-10T16:27:41Z",
   "feature_set": [
     "hour_sin",
     "hour_cos",
@@ -29,51 +29,56 @@
     "regression": "v3_hist_gradient_boosting_tuned",
     "classification": "v2_hist_gradient_boosting"
   },
+  "congestion_quartiles": [
+    1248.5,
+    3427.0,
+    4952.0
+  ],
   "versions": [
     {
       "task": "regression",
       "version": "v1_linear_regression",
       "description": "Linear regression baseline",
-      "mlflow_registered_version": 1,
+      "mlflow_registered_version": 4,
       "file": "part3_machine_learning/models/regressor_v1_linear_regression.joblib",
       "metrics": {
         "mae": 603.0651647612291,
         "rmse": 773.602113543986,
         "r2": 0.8469458345991424,
-        "train_seconds": 0.0644168809999428
+        "train_seconds": 0.0690389689998483
       }
     },
     {
       "task": "regression",
       "version": "v2_hist_gradient_boosting",
       "description": "Gradient-boosted trees, default settings",
-      "mlflow_registered_version": 2,
+      "mlflow_registered_version": 5,
       "file": "part3_machine_learning/models/regressor_v2_hist_gradient_boosting.joblib",
       "metrics": {
         "mae": 235.66177878109548,
         "rmse": 387.69687863178854,
         "r2": 0.9615590185477447,
-        "train_seconds": 0.5219905439998911
+        "train_seconds": 0.49326785499988546
       }
     },
     {
       "task": "regression",
       "version": "v3_hist_gradient_boosting_tuned",
       "description": "Gradient-boosted trees, more and deeper trees",
-      "mlflow_registered_version": 3,
+      "mlflow_registered_version": 6,
       "file": "part3_machine_learning/models/regressor_v3_hist_gradient_boosting_tuned.joblib",
       "metrics": {
         "mae": 235.28694781385542,
         "rmse": 386.612174845536,
         "r2": 0.9617738190792284,
-        "train_seconds": 3.0527886249999483
+        "train_seconds": 2.9064868090003984
       }
     },
     {
       "task": "classification",
       "version": "v1_logistic_regression",
       "description": "Logistic regression baseline (class-weighted)",
-      "mlflow_registered_version": 1,
+      "mlflow_registered_version": 4,
       "file": "part3_machine_learning/models/classifier_v1_logistic_regression.joblib",
       "metrics": {
         "accuracy": 0.9759532806595672,
@@ -81,14 +86,14 @@
         "recall": 0.9976303317535545,
         "f1": 0.8891235480464625,
         "roc_auc": 0.9967620941991938,
-        "train_seconds": 0.7368909780000195
+        "train_seconds": 1.174650025000119
       }
     },
     {
       "task": "classification",
       "version": "v2_hist_gradient_boosting",
       "description": "Gradient-boosted trees (class-weighted)",
-      "mlflow_registered_version": 2,
+      "mlflow_registered_version": 5,
       "file": "part3_machine_learning/models/classifier_v2_hist_gradient_boosting.joblib",
       "metrics": {
         "accuracy": 0.9866025420817588,
@@ -96,14 +101,14 @@
         "recall": 0.9822274881516587,
         "f1": 0.9340845070422535,
         "roc_auc": 0.997799068112718,
-        "train_seconds": 0.8231059559998357
+        "train_seconds": 0.7363754409998364
       }
     },
     {
       "task": "classification",
       "version": "v3_hist_gradient_boosting_tuned",
       "description": "Gradient-boosted trees, tuned (class-weighted)",
-      "mlflow_registered_version": 3,
+      "mlflow_registered_version": 6,
       "file": "part3_machine_learning/models/classifier_v3_hist_gradient_boosting_tuned.joblib",
       "metrics": {
         "accuracy": 0.9866025420817588,
@@ -111,7 +116,7 @@
         "recall": 0.9822274881516587,
         "f1": 0.9340845070422535,
         "roc_auc": 0.9976277785554185,
-        "train_seconds": 1.2666244249999181
+        "train_seconds": 1.3135287809996044
       }
     }
   ]
