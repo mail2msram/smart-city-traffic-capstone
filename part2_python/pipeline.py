@@ -275,10 +275,18 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+def rel(path: Path) -> str:
+    """Path relative to the repository root, so logs are portable between machines."""
+    try:
+        return Path(path).resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        return str(path)
+
+
 def save_csv(df: pd.DataFrame, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(path, index=False)
-    logger.info("Saved %s (%d rows x %d columns)", path, df.shape[0], df.shape[1])
+    logger.info("Saved %s (%d rows x %d columns)", rel(path), df.shape[0], df.shape[1])
 
 
 # ---------------------------------------------------------------------------
@@ -313,11 +321,15 @@ def run(args: argparse.Namespace) -> None:
 def main(argv=None) -> int:
     args = parse_args(argv)
     setup_logging(debug=args.debug)
-    logger.info("Pipeline started (input=%s, debug=%s)", args.input, args.debug)
+    logger.info("Pipeline started (input=%s, debug=%s)", rel(args.input), args.debug)
     try:
         run(args)
     except PipelineError as exc:
         logger.error("Pipeline stopped: %s", exc, exc_info=True)
+        return 1
+    except ImportError as exc:
+        logger.error("Pipeline stopped: a required package is missing (%s). "
+                     "Run 'pip install -r requirements.txt'", exc, exc_info=True)
         return 1
     except (OSError, ValueError, KeyError) as exc:
         logger.error("Pipeline stopped by an unexpected data or I/O error: %s", exc, exc_info=True)

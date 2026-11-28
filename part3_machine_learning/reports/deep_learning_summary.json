@@ -1,0 +1,83 @@
+{
+  "problem": "next-hour traffic_volume from the previous 24 hours",
+  "test_windows": 8304,
+  "baselines": {
+    "persistence_t-1": {
+      "mae": 588.7102661132812,
+      "rmse": 816.7988891601562,
+      "r2": 0.8294358849525452
+    },
+    "same_hour_yesterday_t-24": {
+      "mae": 567.8287353515625,
+      "rmse": 1027.84326171875,
+      "r2": 0.7299083471298218
+    }
+  },
+  "lstm": {
+    "mae": 195.13156127929688,
+    "rmse": 306.400390625,
+    "r2": 0.9759986400604248,
+    "train_seconds": 11.729108163000092,
+    "epochs_run": 13
+  },
+  "tree_twin": {
+    "mae": 149.88304922465818,
+    "rmse": 232.80310424819976,
+    "r2": 0.9861440954332742
+  },
+  "shap": {
+    "tree_twin": {
+      "method": "TreeExplainer",
+      "mean_abs_shap": {
+        "lag_1": 1293.03,
+        "hour_cos": 548.1,
+        "lag_24": 126.19,
+        "hour_sin": 107.68,
+        "lag_2": 65.26,
+        "lag_3": 48.96,
+        "rolling_mean_24": 45.6,
+        "dow_sin": 26.23,
+        "rolling_max_24": 14.96,
+        "is_weekend": 9.88,
+        "temp_c": 7.46,
+        "dow_cos": 6.66,
+        "weather_severity": 6.3,
+        "is_holiday": 3.43
+      }
+    },
+    "task1_regressor": {
+      "method": "TreeExplainer",
+      "mean_abs_shap": {
+        "hour_cos": 1460.02,
+        "hour_sin": 529.43,
+        "is_peak_hour": 400.71,
+        "dow_sin": 102.87,
+        "dow_cos": 72.92,
+        "temp_c": 61.5,
+        "is_weekend": 55.02,
+        "month_cos": 45.14,
+        "is_holiday": 41.35,
+        "month_sin": 38.97,
+        "clouds_all": 23.68,
+        "weather_severity": 18.14,
+        "rain_1h": 7.37,
+        "weather_main_Snow": 3.6,
+        "weather_main_Clouds": 3.31,
+        "is_low_visibility": 2.09,
+        "weather_main_Rain": 1.98,
+        "weather_main_Mist": 1.39,
+        "is_precipitation": 1.39,
+        "weather_main_Thunderstorm": 1.29,
+        "weather_main_Haze": 0.89,
+        "is_freezing": 0.68,
+        "weather_main_Clear": 0.46,
+        "weather_main_Fog": 0.37,
+        "snow_1h": 0.32,
+        "weather_main_Drizzle": 0.14,
+        "is_severe_weather": 0.0,
+        "weather_main_Smoke": 0.0,
+        "weather_main_Squall": 0.0
+      }
+    }
+  }
+}

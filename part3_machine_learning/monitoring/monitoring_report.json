@@ -1,0 +1,465 @@
+{
+  "generated_at": "2026-11-10T16:34:34Z",
+  "model_version": "v3_hist_gradient_boosting_tuned",
+  "acceptance_mae": 277.1369149370002,
+  "thresholds": {
+    "mae_ratio": [
+      1.25,
+      1.5
+    ],
+    "psi": [
+      0.25,
+      1.0
+    ]
+  },
+  "check_names": [
+    "mae_ratio",
+    "psi_temp_c",
+    "psi_traffic_volume",
+    "psi_hour",
+    "psi_weather_main"
+  ],
+  "batches": [
+    {
+      "batch": "2017-10",
+      "rows": 744,
+      "mae": 216.34167090354208,
+      "bias": -117.25090234123569,
+      "status": "PASS",
+      "label": "PASS / Normal",
+      "reasons": [],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.7806310139258124,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.06190166892760111,
+          "status": "PASS"
+        },
+        "psi_traffic_volume": {
+          "value": 0.04924855352624924,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0017657194185399083,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.17369176487833993,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "batch": "2017-11",
+      "rows": 716,
+      "mae": 287.6083213376319,
+      "bias": -144.69413020431418,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_temp_c=0.36 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 1.037784235286779,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.3649968274171297,
+          "status": "WATCH"
+        },
+        "psi_traffic_volume": {
+          "value": 0.08407028373601762,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0011829640037046341,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.12969340183661676,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "batch": "2017-12",
+      "rows": 740,
+      "mae": 328.1289886911091,
+      "bias": -64.98645968818316,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_temp_c=0.33 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 1.183995963748462,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.33249274781849075,
+          "status": "WATCH"
+        },
+        "psi_traffic_volume": {
+          "value": 0.015487415585654056,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0007458315640059667,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.15026095997393862,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "batch": "2018-01",
+      "rows": 742,
+      "mae": 309.5840744550934,
+      "bias": 34.44446179307332,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_weather_main=0.31 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 1.117079890008407,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.1275789198453447,
+          "status": "PASS"
+        },
+        "psi_traffic_volume": {
+          "value": 0.023424538112252924,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0009162361892419569,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.3074967176619147,
+          "status": "WATCH"
+        }
+      }
+    },
+    {
+      "batch": "2018-02",
+      "rows": 672,
+      "mae": 246.71560668823,
+      "bias": -15.819637386541926,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_temp_c=0.28 (WATCH)",
+        "psi_weather_main=0.31 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.8902300393446839,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.283594203111202,
+          "status": "WATCH"
+        },
+        "psi_traffic_volume": {
+          "value": 0.0200998111509612,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0005659325728772857,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.3126236042733608,
+          "status": "WATCH"
+        }
+      }
+    },
+    {
+      "batch": "2018-03",
+      "rows": 733,
+      "mae": 224.17826492511932,
+      "bias": 3.882132476005054,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_temp_c=0.76 (WATCH)",
+        "psi_weather_main=0.30 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.8089079903919706,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.7580444777486192,
+          "status": "WATCH"
+        },
+        "psi_traffic_volume": {
+          "value": 0.022206990855549075,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0013528420390974169,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.3008543712967907,
+          "status": "WATCH"
+        }
+      }
+    },
+    {
+      "batch": "2018-04",
+      "rows": 720,
+      "mae": 301.94596365570806,
+      "bias": 86.8013916992512,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_temp_c=0.75 (WATCH)",
+        "psi_weather_main=0.58 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 1.0895191054730025,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.7467194214264194,
+          "status": "WATCH"
+        },
+        "psi_traffic_volume": {
+          "value": 0.019230830080475894,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0003913341491117874,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.5799886995812097,
+          "status": "WATCH"
+        }
+      }
+    },
+    {
+      "batch": "2018-05",
+      "rows": 743,
+      "mae": 180.21351391955272,
+      "bias": 32.8353851311183,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_temp_c=0.55 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.6502688895144825,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.5494984223274999,
+          "status": "WATCH"
+        },
+        "psi_traffic_volume": {
+          "value": 0.014806665062782198,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.00010972967852367967,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.1463789566720636,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "batch": "2018-06",
+      "rows": 719,
+      "mae": 162.57112939779876,
+      "bias": -5.101669782817488,
+      "status": "PASS",
+      "label": "PASS / Normal",
+      "reasons": [],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.5866094361148353,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.21757095402334828,
+          "status": "PASS"
+        },
+        "psi_traffic_volume": {
+          "value": 0.017630890275587147,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.001045740381284928,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.05921494526005712,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "batch": "2018-07",
+      "rows": 744,
+      "mae": 207.05384761011996,
+      "bias": -38.227845430863006,
+      "status": "PASS",
+      "label": "PASS / Normal",
+      "reasons": [],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.7471175309041317,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.016803670860197507,
+          "status": "PASS"
+        },
+        "psi_traffic_volume": {
+          "value": 0.059226493227958255,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 8.054466005851103e-05,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.061977984357508474,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "batch": "2018-08",
+      "rows": 740,
+      "mae": 173.44939302751763,
+      "bias": -17.978376688216617,
+      "status": "WATCH",
+      "label": "WATCH / Keep an eye on it",
+      "reasons": [
+        "psi_weather_main=0.28 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.6258617444267459,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.04981102147534434,
+          "status": "PASS"
+        },
+        "psi_traffic_volume": {
+          "value": 0.03362581820049347,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.00012590203127224396,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.27737396066925357,
+          "status": "WATCH"
+        }
+      }
+    },
+    {
+      "batch": "2018-09",
+      "rows": 720,
+      "mae": 187.00524040704133,
+      "bias": 18.887458965485887,
+      "status": "PASS",
+      "label": "PASS / Normal",
+      "reasons": [],
+      "checks": {
+        "mae_ratio": {
+          "value": 0.6747756445565978,
+          "status": "PASS"
+        },
+        "psi_temp_c": {
+          "value": 0.07073513850509502,
+          "status": "PASS"
+        },
+        "psi_traffic_volume": {
+          "value": 0.027673975256339495,
+          "status": "PASS"
+        },
+        "psi_hour": {
+          "value": 0.0011236826816676104,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.23780387608707104,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "batch": "2018-10 (simulated incident)",
+      "rows": 744,
+      "mae": 941.6792735745705,
+      "bias": 391.2694275207264,
+      "status": "ALERT",
+      "label": "ALERT / Requires investigation",
+      "reasons": [
+        "mae_ratio=3.40 (ALERT)",
+        "psi_temp_c=4.94 (ALERT)",
+        "psi_traffic_volume=0.35 (WATCH)"
+      ],
+      "checks": {
+        "mae_ratio": {
+          "value": 3.3978846657387254,
+          "status": "ALERT"
+        },
+        "psi_temp_c": {
+          "value": 4.940443779962429,
+          "status": "ALERT"
+        },
+        "psi_traffic_volume": {
+          "value": 0.345385502054542,
+          "status": "WATCH"
+        },
+        "psi_hour": {
+          "value": 0.0017657194185399083,
+          "status": "PASS"
+        },
+        "psi_weather_main": {
+          "value": 0.17369176487833993,
+          "status": "PASS"
+        }
+      }
+    }
+  ],
+  "current_status": {
+    "batch": "2018-10 (simulated incident)",
+    "status": "ALERT",
+    "label": "ALERT / Requires investigation",
+    "reasons": [
+      "mae_ratio=3.40 (ALERT)",
+      "psi_temp_c=4.94 (ALERT)",
+      "psi_traffic_volume=0.35 (WATCH)"
+    ]
+  },
+  "summary": {
+    "PASS": 4,
+    "WATCH": 8,
+    "ALERT": 1
+  }
+}

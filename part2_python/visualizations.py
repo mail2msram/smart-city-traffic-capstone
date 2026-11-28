@@ -27,12 +27,21 @@ plt.rcParams.update({
 })
 
 
+def _rel(path: Path) -> str:
+    """Path relative to the repository root, so logs are portable between machines."""
+    root = Path(__file__).resolve().parents[1]
+    try:
+        return path.resolve().relative_to(root).as_posix()
+    except ValueError:
+        return str(path)
+
+
 def _save(fig: plt.Figure, out_dir: Path, name: str) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / name
     fig.savefig(path, bbox_inches="tight")
     plt.close(fig)
-    logger.info("Saved figure %s", path)
+    logger.info("Saved figure %s", _rel(path))
     return path
 
 
@@ -141,5 +150,5 @@ def make_all_figures(df: pd.DataFrame, out_dir: Path) -> list[Path]:
     plots = [plot_hourly_profile, plot_hour_day_heatmap, plot_peak_weather,
              plot_temperature_vs_traffic, plot_volume_distribution, plot_monthly_congestion]
     paths = [plot(df, out_dir) for plot in plots]
-    logger.info("Generated %d figures in %s", len(paths), out_dir)
+    logger.info("Generated %d figures in %s", len(paths), _rel(out_dir))
     return paths

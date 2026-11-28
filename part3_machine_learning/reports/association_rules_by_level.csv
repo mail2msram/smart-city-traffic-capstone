@@ -1,0 +1,5 @@
+antecedents,consequents,support,confidence,lift,plain_language
+day=Weekday AND temp=Cool (0-15C) AND time=AM peak (06-09),congestion=Severe,0.0379,0.9221,3.6889,"When it is Weekday, Cool (0-15C), AM peak (06-09), traffic is Severe congestion 92% of the time, 3.7x more often than the 25% base rate."
+day=Weekend AND temp=Warm (>15C) AND time=PM peak (15-18),congestion=High,0.0209,0.9062,3.6243,"When it is Weekend, Warm (>15C), PM peak (15-18), traffic is High congestion 91% of the time, 3.6x more often than the 25% base rate."
+temp=Freezing (<=0C) AND time=Evening (19-21) AND weather=Cloudy,congestion=Medium,0.012,0.8834,3.5336,"When it is Freezing (<=0C), Evening (19-21), Cloudy, traffic is Medium congestion 88% of the time, 3.5x more often than the 25% base rate."
+day=Weekend AND temp=Freezing (<=0C) AND time=Night (22-05),congestion=Low,0.0241,0.7881,3.1522,"When it is Weekend, Freezing (<=0C), Night (22-05), traffic is Low congestion 79% of the time, 3.2x more often than the 25% base rate."
