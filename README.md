@@ -2,11 +2,11 @@
 
 This repository holds an end-to-end analytics and AI project on hourly westbound I-94 traffic in Minneapolis–St Paul (Metro Interstate Traffic Volume dataset, 48,204 rows, Oct 2012 – Sep 2018).
 
-| Part | Folder | Status |
-|---|---|---|
-| 1 – Data Analytics (SQL, statistics, probability, Power BI) | [`part1_data_analytics/`](part1_data_analytics/README.md) | Complete except the Power BI `.pbix`, which must be built in Power BI Desktop from `powerbi/powerbi_build_guide.md` |
-| 2 – Python pipeline, features, figures, CLI | [`part2_python/`](part2_python/README.md) | Complete |
-| 3 – Machine learning, MLOps, responsible AI | [`part3_machine_learning/`](part3_machine_learning/README.md) | Complete |
+| Part | Folder |
+|---|---|
+| 1 – Data Analytics (SQL, statistics, probability, Power BI) | [`part1_data_analytics/`](part1_data_analytics/README.md) |
+| 2 – Python pipeline, features, figures, CLI | [`part2_python/`](part2_python/README.md) |
+| 3 – Machine learning, MLOps, responsible AI | [`part3_machine_learning/`](part3_machine_learning/README.md) |
 
 Final report: [`final_capstone_report.pdf`](final_capstone_report.pdf) (source: `final_capstone_report.md`). The requirement-by-requirement check against the brief is in [`docs/brief_compliance_checklist.md`](docs/brief_compliance_checklist.md).
 
