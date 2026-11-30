@@ -1,6 +1,6 @@
 # Part 1 – Data Analytics
 
-| Folder / file | What it holds | Brief task |
+| Folder / file | What it holds | Brief task details|
 |---|---|---|
 | `sql/load_to_sqlite.py` | Loads the raw CSV into `sql/traffic.db` (table `traffic`) and verifies row count | 1.1 |
 | `sql/traffic_analysis.sql` | All SQL queries, labelled by task | 1.1–1.3, SQL cross-checks for 2–3 |
