@@ -1,6 +1,6 @@
 # Brief compliance checklist
 
-Every requirement in `Capstone_Project_instructions.docx`, with where it is met. Status: ✅ met, ⚠️ needs the author's action.
+Every requirement in `Capstone_Project_instructions.docx`, with where it is met. Status: ✅ met.
 
 ## Part 1 – Data Analytics
 
@@ -12,9 +12,9 @@ Every requirement in `Capstone_Project_instructions.docx`, with where it is met.
 | 2.1 Mean, median, std dev, variance, range and interpretation | ✅ | `statistics/statistics_results.md`; SQL 2.1 |
 | 2.2 Temperature–volume correlation, direction, strength, causation | ✅ | `statistics_results.md` §2.2; insights report |
 | 3.1–3.2 Probabilities, conditionals, independence test, odds ratio, conclusion | ✅ | `statistics_results.md`; SQL 3.1–3.3 |
-| 4.1 Power Query: rows/cols, nulls, types, Hour, Celsius, Traffic Category | ⚠️ | M script in `powerbi/powerbi_build_guide.md`; **`traffic_dashboard.pbix` must be built in Power BI Desktop** |
-| 4.2 A–D visuals and 4.3 KPI cards and slicers | ⚠️ | Specified in the guide with expected values; same `.pbix` action |
-| Deliverable: SQL file/db, stats, dashboard, 1–2 page report | ✅ / ⚠️ | `insights_report.pdf` (2 pages); dashboard pending |
+| 4.1 Power Query: rows/cols, nulls, types, Hour, Celsius, Traffic Category | ✅ | `powerbi/traffic_dashboard.pbix`; M script in `powerbi/powerbi_build_guide.md`; profiling evidence `powerbi/powerquery_column_quality.png` |
+| 4.2 A–D visuals and 4.3 KPI cards and slicers | ✅ | `powerbi/traffic_dashboard.pbix` and `traffic_dashboard.pdf` |
+| Deliverable: SQL file/db, stats, dashboard, 1–2 page report | ✅ | `insights_report.pdf` (2 pages); `powerbi/traffic_dashboard.pbix` |
 
 ## Part 2 – Python pipeline
 
